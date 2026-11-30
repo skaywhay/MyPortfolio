@@ -10,13 +10,12 @@ Personal portfolio website built with Next.js 14, Tailwind CSS, and Shadcn/UI.
 
 ### Live Demos
 
-- [Project 1](https://demo1.твойдомен.dev) — `React` `TS` `Node` `PG` `Docker`
-- [Project 2](https://demo2.твойдомен.dev) — `Next.js` `Shadcn` `TanStack Query`
+- [Project 1](https://skaywhay.github.io/hakaton-cifrovoy-cod/) — `HTML` `JAVASCRIPT` `CSS`
 
 ### Source Code
 
-- [Project 1](https://github.com/skaywhay/repo1) — `React` `TS` `Node` `PG` `Docker`
-- [Project 2](https://github.com/skaywhay/repo2) — `Next.js` `Shadcn` `TanStack Query`
+- [Project 1]([https://github.com/skaywhay/repo1](https://github.com/skaywhay/hakaton-cifrovoy-cod)) — `HTML` `JAVASCRIPT` `CSS`
+- [Project 2]([https://github.com/skaywhay/repo2](https://github.com/skaywhay/spherum-assistant)) — `TS` `Python` `CSS` `Docker` `HTML` `JS`
 
 ## Features
 
@@ -25,14 +24,3 @@ Personal portfolio website built with Next.js 14, Tailwind CSS, and Shadcn/UI.
 - Smooth animations
 - Accessible (WCAG AA)
 - Fast performance (Lighthouse 90+)
-
-## Development
-
-```bash
-pnpm install
-pnpm dev
-```
-
-## Deploy
-
-Automatic deployment to Vercel on push to main.
