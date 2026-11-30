@@ -16,6 +16,7 @@ Personal portfolio website built with Next.js 14, Tailwind CSS, and Shadcn/UI.
 
 - [Project 1](https://github.com/skaywhay/hakaton-cifrovoy-cod) — `HTML` `JAVASCRIPT` `CSS`
 - [Project 2](https://github.com/skaywhay/spherum-assistant) — `TS` `Python` `CSS` `Docker` `HTML` `JS`
+- [Project_3](https://github.com/skaywhay/ytapp)
 
 ## Features
 
