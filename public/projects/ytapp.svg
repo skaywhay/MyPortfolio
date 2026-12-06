@@ -1,0 +1,31 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a0a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a1a2e;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff0000;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff3333;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="monet1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff0000;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#ff6600;stop-opacity:0.1" />
+    </linearGradient>
+    <linearGradient id="monet2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0066ff;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#00ccff;stop-opacity:0.1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <ellipse cx="200" cy="200" rx="300" ry="200" fill="url(#monet1)" filter="blur(80px)"/>
+  <ellipse cx="1000" cy="600" rx="250" ry="180" fill="url(#monet2)" filter="blur(80px)"/>
+  <rect x="100" y="100" width="1000" height="600" rx="12" fill="none" stroke="url(#accent)" stroke-width="2" opacity="0.3"/>
+  <text x="600" y="320" font-family="system-ui, sans-serif" font-size="56" font-weight="700" fill="#ffffff" text-anchor="middle">YT Deck</text>
+  <text x="600" y="380" font-family="system-ui, sans-serif" font-size="22" fill="#cccccc" text-anchor="middle">Universal Media Downloader</text>
+  <text x="600" y="430" font-family="system-ui, sans-serif" font-size="18" fill="#888888" text-anchor="middle">1800+ platforms • Material Design 3 • Byte-range trimming</text>
+  <rect x="450" y="500" width="300" height="56" rx="8" fill="url(#accent)"/>
+  <text x="600" y="538" font-family="system-ui, sans-serif" font-size="20" font-weight="600" fill="#ffffff" text-anchor="middle">View on GitHub</text>
+  <circle cx="300" cy="400" r="60" fill="url(#accent)" opacity="0.2"/>
+  <text x="300" y="410" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#ff0000" text-anchor="middle">▶</text>
+</svg>

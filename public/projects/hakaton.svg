@@ -1,0 +1,32 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a0a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e1e2e;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1d4ed8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1d4ed8;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:0.1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <ellipse cx="600" cy="300" rx="400" ry="200" fill="url(#glow)" filter="blur(100px)"/>
+  <rect x="100" y="100" width="1000" height="600" rx="12" fill="none" stroke="url(#accent)" stroke-width="2" opacity="0.3"/>
+  <text x="600" y="300" font-family="system-ui, sans-serif" font-size="42" font-weight="700" fill="#ffffff" text-anchor="middle">Цифровой код</text>
+  <text x="600" y="350" font-family="system-ui, sans-serif" font-size="24" fill="#3b82f6" text-anchor="middle">Навигатор IT-профессий</text>
+  <text x="600" y="400" font-family="system-ui, sans-serif" font-size="18" fill="#888888" text-anchor="middle">10 specializations • 6 scenarios • 8 simulators • Cyber-ID Canvas</text>
+  <rect x="450" y="480" width="300" height="56" rx="8" fill="url(#accent)"/>
+  <text x="600" y="518" font-family="system-ui, sans-serif" font-size="20" font-weight="600" fill="#ffffff" text-anchor="middle">Live Demo</text>
+  <g transform="translate(200, 550)">
+    <rect x="0" y="0" width="120" height="80" rx="8" fill="#1d4ed8" opacity="0.3"/>
+    <text x="60" y="48" font-family="JetBrains Mono, monospace" font-size="14" fill="#3b82f6" text-anchor="middle">Frontend</text>
+  </g>
+  <g transform="translate(880, 550)">
+    <rect x="0" y="0" width="120" height="80" rx="8" fill="#06b6d4" opacity="0.3"/>
+    <text x="60" y="48" font-family="JetBrains Mono, monospace" font-size="14" fill="#22d3ee" text-anchor="middle">Canvas API</text>
+  </g>
+</svg>

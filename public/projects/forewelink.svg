@@ -1,0 +1,19 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a0a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a1a1a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff6600;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff8800;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect x="100" y="100" width="1000" height="600" rx="12" fill="none" stroke="url(#accent)" stroke-width="2" opacity="0.3"/>
+  <text x="600" y="350" font-family="system-ui, sans-serif" font-size="48" font-weight="700" fill="#ffffff" text-anchor="middle">Forewelink</text>
+  <text x="600" y="410" font-family="system-ui, sans-serif" font-size="22" fill="#cccccc" text-anchor="middle">Landing Page</text>
+  <text x="600" y="450" font-family="system-ui, sans-serif" font-size="18" fill="#888888" text-anchor="middle">HTML • CSS • JavaScript</text>
+  <rect x="450" y="520" width="300" height="56" rx="8" fill="url(#accent)"/>
+  <text x="600" y="558" font-family="system-ui, sans-serif" font-size="20" font-weight="600" fill="#ffffff" text-anchor="middle">View on GitHub</text>
+</svg>

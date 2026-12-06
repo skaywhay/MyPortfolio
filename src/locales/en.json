@@ -1,0 +1,145 @@
+{
+  "nav": {
+    "projects": "Projects",
+    "about": "About",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "hero": {
+    "badge": "Available for freelance & remote work",
+    "titleBefore": "Building fast, accessible ",
+    "titleHighlight": "web applications",
+    "titleAfter": " that scale",
+    "description": "Building fast, accessible, and scalable web applications. Official self-employed status. Open for freelance and remote work.",
+    "ctaPrimary": "Get in touch",
+    "ctaSecondary": "View on GitHub",
+    "codeComment1": "// Fullstack Developer",
+    "codeConst": "const",
+    "codeStack": "stack",
+    "codeEquals": "=",
+    "codeBracket": "[",
+    "tech1": "\"React 18\"",
+    "tech2": "\"Next.js 14\"",
+    "tech3": "\"TypeScript\"",
+    "tech4": "\"Tailwind CSS\"",
+    "tech5": "\"Node.js\"",
+    "tech6": "\"PostgreSQL\"",
+    "tech7": "\"Docker\"",
+    "codeCloseBracket": "]",
+    "codeComment2": "// Open to opportunities"
+  },
+  "projects": {
+    "titleBefore": "Selected ",
+    "titleHighlight": "Work",
+    "subtitle": "A collection of projects I've built — from full-stack applications to developer tools. Each project represents a challenge solved and a lesson learned.",
+    "featuredTitle": "Featured Projects",
+    "featuredBadge": "Featured",
+    "moreTitle": "More Projects",
+    "countOne": "project",
+    "countFew": "projects",
+    "countMany": "projects",
+    "tagsLabel": "Technologies used",
+    "viewAll": "View All on GitHub",
+    "liveDemo": "Live Demo",
+    "viewCode": "Code"
+  },
+  "about": {
+    "titleBefore": "About ",
+    "titleHighlight": "Me",
+    "p1Before": "Hi, I'm ",
+    "p1Highlight": "SkyWhy",
+    "p1After": " — a fullstack developer with a passion for building fast, accessible, and scalable web applications.",
+    "p2Before": "I specialize in the ",
+    "p2Highlight1": "React/Next.js",
+    "p2Middle1": " ecosystem and ",
+    "p2Highlight2": "TypeScript",
+    "p2Middle2": ", with solid experience in backend development using ",
+    "p2Highlight3": "Node.js",
+    "p2Middle3": ", ",
+    "p2Highlight4": "PostgreSQL",
+    "p2After": ", and modern infrastructure tools.",
+    "p3Before": "Currently ",
+    "p3Highlight": "self-employed",
+    "p3After": " and open for freelance projects and remote positions. I believe in clean code, good documentation, and delivering value through thoughtful engineering.",
+    "badges": {
+      "hire": "Available for hire",
+      "remote": "Remote first",
+      "freelance": "Freelance friendly"
+    },
+    "skills": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "tools": "Tools & DevOps"
+    },
+    "stats": {
+      "experience": "Years Experience",
+      "projects": "Projects Delivered",
+      "satisfaction": "Client Satisfaction"
+    }
+  },
+  "contact": {
+    "titleBefore": "Let's ",
+    "titleHighlight": "Work Together",
+    "subtitle": "Have a project in mind? I'm always open to discussing new opportunities, whether it's a full-time role, freelance project, or just a coffee chat.",
+    "preferEmail": "Prefer email?",
+    "form": {
+      "title": "Send a Message",
+      "name": "Name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "your@email.com",
+      "subject": "Subject",
+      "subjectPlaceholder": "Select a topic",
+      "subjectOptions": {
+        "freelance": "Freelance Project",
+        "fulltime": "Full-time Position",
+        "collaboration": "Collaboration",
+        "other": "Other"
+      },
+      "message": "Message",
+      "messagePlaceholder": "Tell me about your project, timeline, budget, or just say hi...",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "success": "Message Sent!",
+      "error": "Failed to Send",
+      "successMessage": "Thanks for reaching out! I'll get back to you soon.",
+      "mailtoMessage": "Your email client has been opened with the prefilled message. You can also reach out directly via Telegram.",
+      "errorMessage": "Something went wrong. Please try again or contact me directly.",
+      "disclaimer": "By submitting, you agree to share your info for the purpose of responding to your inquiry.",
+      "errorPrefix": "Error:",
+      "errors": {
+        "nameRequired": "Please enter your name.",
+        "nameTooShort": "Name must be between 2 and 100 characters.",
+        "emailInvalid": "Enter an email address in the format you@example.com.",
+        "subjectRequired": "Please select a subject.",
+        "messageRequired": "Please enter a message.",
+        "messageTooShort": "Message must be between 10 and 2000 characters.",
+        "rateLimited": "Too many messages sent. Please wait a few minutes before trying again."
+      }
+    },
+    "contacts": {
+      "telegram": "Telegram",
+      "github": "GitHub"
+    }
+  },
+  "footer": {
+    "description": "Building fast, accessible, and scalable web applications. Open for freelance and remote work.",
+    "navigation": "Navigation",
+    "skills": "Skills",
+    "contact": "Contact",
+    "openForFreelance": "Open for freelance & remote work",
+    "copyright": "© {year} SkyWhy. Built with Next.js, Tailwind CSS, and care."
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "description": "Sorry, we couldn't find the page you're looking for. It might have been moved or doesn't exist.",
+    "goHome": "Go Home",
+    "goBack": "Go Back",
+    "quickLinksTitle": "Quick links to sections"
+  },
+  "language": {
+    "en": "English",
+    "ru": "Русский"
+  }
+}

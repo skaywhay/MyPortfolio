@@ -1,0 +1,145 @@
+{
+  "nav": {
+    "projects": "Проекты",
+    "about": "Обо мне",
+    "contact": "Контакты",
+    "openMenu": "Открыть меню",
+    "closeMenu": "Закрыть меню"
+  },
+  "hero": {
+    "badge": "Открыт для фриланса и удалённой работы",
+    "titleBefore": "Создаю быстрые, доступные ",
+    "titleHighlight": "веб-приложения",
+    "titleAfter": ", которые масштабируются",
+    "description": "Создаю быстрые, доступные и масштабируемые веб-приложения. Официальный самозанятый. Открыт для фриланса и удалённой работы.",
+    "ctaPrimary": "Связаться",
+    "ctaSecondary": "GitHub",
+    "codeComment1": "// Fullstack Developer",
+    "codeConst": "const",
+    "codeStack": "stack",
+    "codeEquals": "=",
+    "codeBracket": "[",
+    "tech1": "\"React 18\"",
+    "tech2": "\"Next.js 14\"",
+    "tech3": "\"TypeScript\"",
+    "tech4": "\"Tailwind CSS\"",
+    "tech5": "\"Node.js\"",
+    "tech6": "\"PostgreSQL\"",
+    "tech7": "\"Docker\"",
+    "codeCloseBracket": "]",
+    "codeComment2": "// Open to opportunities"
+  },
+  "projects": {
+    "titleBefore": "Избранные ",
+    "titleHighlight": "работы",
+    "subtitle": "Коллекция проектов — от full-stack приложений до инструментов для разработчиков. Каждый проект — решённая задача и полученный опыт.",
+    "featuredTitle": "Рекомендуемые проекты",
+    "featuredBadge": "Топ",
+    "moreTitle": "Остальные проекты",
+    "countOne": "проект",
+    "countFew": "проекта",
+    "countMany": "проектов",
+    "tagsLabel": "Используемые технологии",
+    "viewAll": "Все проекты на GitHub",
+    "liveDemo": "Демо",
+    "viewCode": "Код"
+  },
+  "about": {
+    "titleBefore": "Обо ",
+    "titleHighlight": "мне",
+    "p1Before": "Привет, я ",
+    "p1Highlight": "SkyWhy",
+    "p1After": " — фуллстек-разработчик, увлечённый созданием быстрых, доступных и масштабируемых веб-приложений.",
+    "p2Before": "Специализируюсь на экосистеме ",
+    "p2Highlight1": "React/Next.js",
+    "p2Middle1": " и ",
+    "p2Highlight2": "TypeScript",
+    "p2Middle2": ", с опытом бэкенда на ",
+    "p2Highlight3": "Node.js",
+    "p2Middle3": ", ",
+    "p2Highlight4": "PostgreSQL",
+    "p2After": " и современных инфраструктурных инструментах.",
+    "p3Before": "Сейчас ",
+    "p3Highlight": "самозанятый",
+    "p3After": ", открыт для фриланс-проектов и удалённых позиций. Верю в чистый код, понятную документацию и создание реальной ценности через продуманную инженерию.",
+    "badges": {
+      "hire": "Открыт для предложений",
+      "remote": "Удалёнка",
+      "freelance": "Фриланс"
+    },
+    "skills": {
+      "frontend": "Фронтенд",
+      "backend": "Бэкенд",
+      "tools": "Инструменты и DevOps"
+    },
+    "stats": {
+      "experience": "Лет опыта",
+      "projects": "Выполненных проектов",
+      "satisfaction": "Довольных клиентов"
+    }
+  },
+  "contact": {
+    "titleBefore": "Давайте ",
+    "titleHighlight": "поработаем вместе",
+    "subtitle": "Есть идея проекта? Всегда открыт для обсуждения — будь то полная занятость, фриланс или просто беседа о технологиях.",
+    "preferEmail": "Или напишите на почту:",
+    "form": {
+      "title": "Написать сообщение",
+      "name": "Имя",
+      "namePlaceholder": "Ваше имя",
+      "email": "Email",
+      "emailPlaceholder": "your@email.com",
+      "subject": "Тема",
+      "subjectPlaceholder": "Выберите тему",
+      "subjectOptions": {
+        "freelance": "Фриланс-проект",
+        "fulltime": "Полная занятость",
+        "collaboration": "Сотрудничество",
+        "other": "Другое"
+      },
+      "message": "Сообщение",
+      "messagePlaceholder": "Расскажите о проекте, сроках, бюджете или просто поздоровайтесь...",
+      "submit": "Отправить",
+      "sending": "Отправка...",
+      "success": "Сообщение отправлено!",
+      "error": "Ошибка отправки",
+      "successMessage": "Спасибо! Я скоро свяжусь с вами.",
+      "mailtoMessage": "Открыт почтовый клиент с заполненным письмом. Также можно написать напрямую в Telegram.",
+      "errorMessage": "Что-то пошло не так. Попробуйте снова или напишите мне напрямую.",
+      "disclaimer": "Отправляя форму, вы соглашаетесь на обработку данных для ответа на ваш запрос.",
+      "errorPrefix": "Ошибка:",
+      "errors": {
+        "nameRequired": "Пожалуйста, укажите ваше имя.",
+        "nameTooShort": "Имя должно содержать от 2 до 100 символов.",
+        "emailInvalid": "Введите корректный email в формате you@example.com.",
+        "subjectRequired": "Пожалуйста, выберите тему обращения.",
+        "messageRequired": "Пожалуйста, напишите сообщение.",
+        "messageTooShort": "Сообщение должно содержать от 10 до 2000 символов.",
+        "rateLimited": "Слишком много запросов. Подождите несколько минут и попробуйте снова."
+      }
+    },
+    "contacts": {
+      "telegram": "Telegram",
+      "github": "GitHub"
+    }
+  },
+  "footer": {
+    "description": "Создаю быстрые, доступные и масштабируемые веб-приложения. Открыт для фриланса и удалённой работы.",
+    "navigation": "Навигация",
+    "skills": "Навыки",
+    "contact": "Контакты",
+    "openForFreelance": "Открыт для фриланса и удалённой работы",
+    "copyright": "© {year} SkyWhy. Сделано на Next.js, Tailwind CSS и с заботой."
+  },
+  "notFound": {
+    "title": "Страница не найдена",
+    "description": "Извините, страница не найдена. Возможно, она была перемещена или не существует.",
+    "goHome": "На главную",
+    "goBack": "Назад",
+    "quickLinksTitle": "Быстрый переход к разделам"
+  },
+  "language": {
+    "en": "English",
+    "ru": "Русский"
+  }
+}
