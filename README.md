@@ -11,6 +11,7 @@ Personal portfolio website built with Next.js 14, Tailwind CSS, and Shadcn/UI.
 ### Live Demos
 
 - [Project 1](https://skaywhay.github.io/hakaton-cifrovoy-cod/) — `HTML` `JAVASCRIPT` `CSS`
+- [site](https://skaywhay.github.io/PortfolioSite/) 
 
 ### Source Code
 
